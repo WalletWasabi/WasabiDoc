@@ -47,7 +47,7 @@ Wasabi will prevent you from shutting down the app during the orange aura to not
 
 ![Music Box Coinjoin In Progress](/MusicBoxCoinjoinInProgress.png "Music Box Coinjoin In Progress")
 
-If this is succesfull, the coinjoin is completed and the coinjoin [will show up in the history list](/FAQ/FAQ-UseWasabi.md#how-can-i-see-coinjoins-in-the-history-list).
+If this is successful, the coinjoin is completed and the coinjoin [will show up in the history list](/FAQ/FAQ-UseWasabi.md#how-can-i-see-coinjoins-in-the-history-list).
 
 ![Music Box Success](/MusicBoxCoinjoinSuccessful.png "Music Box Success")
 
