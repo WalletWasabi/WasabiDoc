@@ -1157,12 +1157,6 @@ Type in your recovery words in the correct order, click on `Verify` and it will 
 
 ## Hardware Wallet
 
-[![Watch the video](/Logo_without_text_with_bg_dark_with_yt.png)](https://youtu.be/aU8ysH9JH9M)
-
-[![Watch the video](/Logo_without_text_with_bg_dark_with_yt.png)](https://youtu.be/kocEpndQcsg)
-
-[![Watch the video](/Logo_without_text_with_bg_dark_with_yt.png)](https://youtu.be/sM2uhyROpAQ)
-
 ### What hardware wallets does Wasabi support?
 
 Wasabi uses the Bitcoin Core [Hardware Wallet Interface (HWI)](https://github.com/bitcoin-core/HWI) which allows it to support a variety of hardware wallets.
@@ -1493,16 +1487,14 @@ This can be brought up by pressing and holding the `alt` keystroke (or `option` 
 
 ### Can I consolidate anonset coins?
 
-It is advisable to limit the recombining of mixed coins because it can only decrease the privacy of these coins.
+It is advisable to limit the amount of coinjoined outputs that are spent together as inputs.
 This reveals that all the consolidated UTXOs are controlled by one entity, which was not known before the consolidation.
-That said, if you combine only a couple of mixed coins, you might not reveal your pre-coinjoin transaction history, especially when you did several re-mixes.
+That said, if you combine only a couple of coinjoined outputs, you might not reveal your pre-coinjoin transaction history, especially when you did several re-mixes.
 So consolidating some private coins is OK to do.
 
 :::warning Take great care!
-Never consolidate non-private coins with private (mixed) coins, as this negates the privacy benefits of the coinjoin.
+Never consolidate non-private coins with private coins, as this negates the privacy benefits of the coinjoin.
 :::
-
-[![Watch the video](/Logo_without_text_with_bg_dark_with_yt.png)](https://youtu.be/Tk8-N1kHa4g)
 
 ### How can I send my anonset coins to my hardware wallet?
 
