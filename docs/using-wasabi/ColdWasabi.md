@@ -45,7 +45,7 @@ Methods of cold storage include keeping private keys on a:
 - Hardware wallet
 
 :::tip Use a hardware wallet for cold storage
-There are multiple ways to exercise cold storage, however it is highly reccommended to use a hardware wallet.
+There are multiple ways to exercise cold storage, however it is highly recommended to use a hardware wallet.
 This is by far the best and most secure way of using bitcoin for almost all users.
 :::
 
