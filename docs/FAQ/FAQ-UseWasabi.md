@@ -534,8 +534,7 @@ This dollar amount can differ a bit compared to other wallets/exchanges.
 
 ### Can I pay to many addresses?
 
-Unfortunately pay to many is not yet implemented in the GUI.
-However, you can use the [RPC server `send` call](/using-wasabi/RPC.md#send) and specify multiple destination addresses.
+Yes, multiple payment outputs can be batched into a single transaction by clicking the `Add another payment` button on the sending screen.
 
 ### Can I set a custom change address?
 
