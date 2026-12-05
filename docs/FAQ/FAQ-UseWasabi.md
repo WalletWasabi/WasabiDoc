@@ -1487,9 +1487,9 @@ This can be brought up by pressing and holding the `alt` keystroke (or `option` 
 
 ### Can I consolidate anonset coins?
 
-It is advisable to limit the amount of coinjoin outputs spent together as inputs.
+It is advisable to limit the amount of coinjoined outputs that are spent together as inputs.
 This reveals that all the consolidated UTXOs are controlled by one entity, which was not known before the consolidation.
-That said, if you combine only a couple of coinjoin outputs, you might not reveal your pre-coinjoin transaction history, especially when you did several re-mixes.
+That said, if you combine only a couple of coinjoined outputs, you might not reveal your pre-coinjoin transaction history, especially when you did several re-mixes.
 So consolidating some private coins is OK to do.
 
 :::warning Take great care!
