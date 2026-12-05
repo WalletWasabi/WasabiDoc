@@ -535,6 +535,7 @@ This dollar amount can differ a bit compared to other wallets/exchanges.
 ### Can I pay to many addresses?
 
 Yes, multiple payment outputs can be batched into a single transaction by clicking the `Add another payment` button on the sending screen.
+Batched payments reveal that they originate from a single sender, so it is recommended to queue `Coinjoin payments` for better privacy.
 
 ### Can I set a custom change address?
 
