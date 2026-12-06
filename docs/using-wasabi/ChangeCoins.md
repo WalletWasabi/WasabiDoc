@@ -74,4 +74,5 @@ But if you have a trusted relationship with the two, then this is alright, and n
 
 ### Coinjoin more
 
-Change created from outgoing payments will be registered in a future coinjoin round for end to end privacy. You can use the `Coinjoin Payments` feature to combine steps and avoid creating change at all.
+Change created from outgoing payments will be registered in a future coinjoin round for end to end privacy.
+You can use the `Coinjoin Payments` feature to combine steps and avoid creating change at all.
