@@ -7,13 +7,6 @@
 
 ## Privacy and Wasabi
 
-### #twoweeks
-
-The #twoweeks is a fun inside joke often used in the Wasabi documentation and, more generally, in the Internet community.
-In the case of Wasabi documentation, it usually indicates the arrival of a new function or update, to which the future date is still uncertain.
-
-E.g. "Lightning Network is coming to Wasabi in #twoweeks"
-
 ### Absolute min input count
 
 The client will refuse to participate in coinjoin rounds with a minimum input count lower than this value.
@@ -30,17 +23,6 @@ Anonymity score is a new way to estimate the entropy level of a UTXO in an unequ
 The anonymity score is a metric to help the wallet decide when it's time to stop the coinjoining process.
 Read more: [What is the anonymity score?](/FAQ/FAQ-UseWasabi.md#what-is-the-anonymity-score)
 
-### Anonymity Set (anonset)
-
-The anonymity set is effectively the size of the group you are hiding in during a CoinJoin.
-It's the quantity of equal value outputs of one CoinJoin transaction.
-Read more: [What is the anonymity set?](/FAQ/FAQ-UseWasabi.md#what-is-the-anonymity-set)
-
-### Backend
-
-[The part of a software system that is not usually visible or accessible to a user of that system](https://www.merriam-webster.com/dictionary/back%20end).
-In the case of Wasabi, the backend (indexer) used to provide the block filters to the [client](/glossary/Glossary-PrivacyWasabi.md#Client).
-
 ### Block filters
 
 A filter representing a compact list of addresses in one block.
@@ -53,12 +35,6 @@ Read more: [BIP 158: Compact Block Filters for Light Clients](https://github.com
 Blockchain analysis is used by transaction surveillance companies to follow the transaction history of coins.
 Techniques like the common-input-ownership heuristic or change detection are used to create a cluster of transactions belonging to one user.
 Read more: [Blockchain Analysis](/why-wasabi/TransactionSurveillanceCompanies.md#blockchain-analysis)
-
-### Bloom Filter
-
-A filter used primarily by SPV clients to request only block headers and merkle proofs of a given transaction from full nodes.
-This is very bad for privacy, as third party servers learn about which addresses you are interested in.
-Read more: [BIP 37: Connection Bloom Filtering](https://github.com/bitcoin/bips/blob/master/bip-0037.mediawiki)
 
 ### Change Address Detection
 
@@ -109,7 +85,7 @@ This is a heuristic or assumption which says that if a transaction has more than
 
 ### Coordinator
 
-The coordinator is a server which creates coinjoins and accepts UTXOs in the mix.
+The coordinator is a server which creates coinjoins and rejects dishonest UTXOs.
 Read more: [How does my wallet communicate with the Wasabi coordinator server?](/FAQ/FAQ-UseWasabi.md#how-does-my-wallet-communicate-with-the-wasabi-coordinator-server)
 
 ### Daemon
@@ -173,9 +149,9 @@ Safety coinjoin is a concept for doing an extra coinjoin after a user registers 
 This was added in Wasabi [2.0.6 version](https://github.com/WalletWasabi/WalletWasabi/releases/tag/v2.0.6) to increase privacy for people who generate a new wallet -> receive a coin -> do one coinjoin -> send all the money out.
 It aims to prevent targeted analysis that compares the value of consolidated coinjoin outputs with the value of one of the coinjoin's inputs.
 
-### Stop coinjoin (Pleb Stop) threshold
+### Stop coinjoin threshold
 
-The _Stop coinjoin threshold_, a.k.a Pleb Stop, is the confirmed wallet balance under which coinjoin will automatically stop/not start.
+The _Stop coinjoin threshold_ is the confirmed wallet balance under which coinjoin will automatically stop/not start.
 The amount can be changed in the _Coinjoin Settings_ (_Stop coinjoin threshold_ setting), the default is 0.005 BTC.
 
 ### Taint
@@ -196,11 +172,6 @@ A transaction surveillance company is one which attempts to spy on all Bitcoin u
 Their business model is usually to sell the data to any government, corporation or individual willing to pay for their services.
 Read more: [Transaction Surveillance Companies](/why-wasabi/TransactionSurveillanceCompanies.md)
 
-### Tumbling / Tumbler
-
-Tumbling is a synonym of 'Mixing'.
-Similarly, Tumbler is the synonym of 'Mixer'.
-
 ### WabiSabi
 
 WabiSabi is a protocol for constructing coinjoin transactions with the aid of a centralized coordinator.
@@ -211,16 +182,6 @@ Read more: [WabiSabi](https://github.com/zkSNACKs/WabiSabi/releases/latest/downl
 
 A careful analyst sometimes deduces which software created a certain transaction, because many different wallet softwares don't always create transactions in exactly the same way.
 
-### Wasabika
-
-Wasabikas are builders, users and supporters of Wasabi in general.
-
 ### XPUB (Extended Public Key)
 
 An xpub, also known as Extended Public Key, is a part of BIP-32 that will allow you to observe your wallet without the private key (xpriv).
-
-### ZeroLink
-
-ZeroLink is a framework to holistically design a privacy and fungibility setup for Bitcoin.
-This encompasses more than just a single coinjoin transaction, but also includes network level privacy defense against third party spying.
-Read more: [ZeroLink: the Bitcoin Fungibility Framework](/using-wasabi/CoinJoin.md#zerolink-protocol-step-by-step)
