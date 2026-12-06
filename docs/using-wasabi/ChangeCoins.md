@@ -28,7 +28,7 @@ This process is applicable to any Bitcoin transaction where the _sent_ amount is
 ### Coinjoin change
 
 In some few cases, especially for the wealthiest user of a coinjoin, there will be an `anonymity score 1` output in a coinjoin transaction.
-Eventhough it is not trivial to link those to the inputs of the same user, they should be handled with care.
+Even though it is not trivial to link those to the inputs of the same user, they should be handled with care.
 Wasabi will not automatically spend those change coins in a payment, but instead register them again in a future coinjoin round.
 
 ## Why change is an issue
@@ -45,7 +45,7 @@ You want to avoid merging coins with different anonymity set values whenever pos
 
 ### Avoid change in the first place
 
-Whenever possible, choose UTXO's for transactions where the destination addresses receive the entire value of your UTXO's, and you don't get any change back.
+Whenever possible, choose UTXOs for transactions where the destination addresses receive the entire value of your UTXOs, and you don't get any change back.
 This can easily be done by clicking the shield icon in the top right corner of the transaction preview screen, and adjusting the payment amount to be slightly higher or lower.
 This might not be possible in some cases where you have to pay a specific value of a payment request.
 
@@ -74,5 +74,4 @@ But if you have a trusted relationship with the two, then this is alright, and n
 
 ### Coinjoin more
 
-Since Wasabi 2.0 has a minimum amount for coinjoin of only 5000 sats, any change coin with an amount larger than that will be registered in a future coinjoin round.
-If you wait long enough, Wasabi will make sure that you don't have any anonscore 1 change coin in your wallet, but only private coins not linked to any previous payment.
+Change created from outgoing payments will be registered in a future coinjoin round for end to end privacy. You can use the `Coinjoin Payments` feature to combine steps and avoid creating change at all.
