@@ -188,7 +188,6 @@ export default defineUserConfig({
                 children: [
                     "/using-wasabi/DiscreetMode.md",
                     "/using-wasabi/Testnet.md",
-                    "/using-wasabi/PayJoin.md",
                     "/using-wasabi/Daemon.md",
                     "/using-wasabi/StartupParameters.md",
                     "/using-wasabi/RPC.md",
