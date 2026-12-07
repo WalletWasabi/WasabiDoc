@@ -47,7 +47,6 @@ Further tutorials about the different parts of the wallet, for newbies and power
 - [Headless Wasabi Daemon](/using-wasabi/Daemon.md)
 - [RPC Interface](/using-wasabi/RPC.md)
 - [Discreet Mode](/using-wasabi/DiscreetMode.md)
-- [PayJoin](/using-wasabi/PayJoin.md)
 - [Testnet](/using-wasabi/Testnet.md)
 - [Supported BIPs](/using-wasabi/BIPs.md)
 - [Scheme Scripting](/using-wasabi/SchemeScripting.md)
