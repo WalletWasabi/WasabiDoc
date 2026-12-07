@@ -125,6 +125,7 @@ For example, the suggestions will warn the user when the transaction contains no
 
 There are warnings for:
 - Interlinking labels
+- Using pay-to-many (interlinking recipients)
 - Using non-private coins
 - Using semi-private coins
 - Creating change
