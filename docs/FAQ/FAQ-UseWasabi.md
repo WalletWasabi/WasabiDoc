@@ -1273,22 +1273,12 @@ The anonymity score (number) is tied to your wallet that you used to coinjoin, i
 
 You should put a meaningful label when you generate a receive address in your hardware wallet, e.g. "private UTXO" (something that reminds you that you got this UTXO from your Wasabi Wallet and that it was coinjoined).
 
-### Can I use Trezor One with Wasabi?
-
-No. Unfortunately, Trezor One is not supported by Wasabi Wallet.
-For the complete list of all the officially supported hardware wallets, click [here](https://github.com/WalletWasabi/WalletWasabi/blob/master/WalletWasabi.Documentation/WasabiCompatibility.md#officially-supported-hardware-wallets).
-
 ### Can I use BitBox with Wasabi?
 
 Yes, since Wasabi version [2.0.7](https://github.com/WalletWasabi/WalletWasabi/releases/tag/v2.0.7) BitBox02-BtcOnly is supported, and since Wasabi version [2.8.4](https://github.com/WalletWasabi/WalletWasabi/releases/tag/v2.8.4) the BitBox02 Nova as well.
 
 The device by default asks for a "Pairing code", currently, there is no such function in Wasabi. 
 Therefore, either disable the feature or unlock the device with BitBoxApp or hwi-qt before using it with Wasabi.
-
-### How can I type in the passphrase of my Trezor T?
-
-After connecting the Trezor T to your computer and upon trying to load your wallet, you get a message on the Trezor T to choose where to type your passphrase, on the device or the host (computer), choose the first option (device) then enter the passprase using the touchscreen of your Trezor T.
-Wasabi wallet will now load this passphrase protected wallet.
 
 ### I have coinjoined with a Trezor device on Trezor Suite, but in Wasabi I cannot see my coins?
 
