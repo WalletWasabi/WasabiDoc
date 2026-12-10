@@ -142,13 +142,6 @@ They are literally peers in the network, or in the coinjoin.
 RPC, or Remote Procedure Call, is an interface to interact with Wasabi Wallet programmatically.
 Read more: [RPC Interface](/using-wasabi/RPC.md)
 
-### Safety coinjoin
-
-Safety coinjoin is a concept for doing an extra coinjoin after a user registers only _anonymity score_ 1 (non-private) coins in their first round.
-
-This was added in Wasabi [2.0.6 version](https://github.com/WalletWasabi/WalletWasabi/releases/tag/v2.0.6) to increase privacy for people who generate a new wallet -> receive a coin -> do one coinjoin -> send all the money out.
-It aims to prevent targeted analysis that compares the value of consolidated coinjoin outputs with the value of one of the coinjoin's inputs.
-
 ### Stop coinjoin threshold
 
 The _Stop coinjoin threshold_ is the confirmed wallet balance under which coinjoin will automatically stop/not start.
