@@ -455,18 +455,6 @@ It is especially important to **NEVER** send your extended public key to any thi
 This is a complete de-anonymization of your entire wallet!!
 :::
 
-### Why does Wasabi only use SegWit bech32 addresses?
-
-Wasabi was created after the activation of SegWit, and it makes sense to support the most advanced address type, which has numerous benefits.
-For example, the malleability fix and the large savings on mining fees for SegWit transactions.
-
-### Why do some third party services say the Wasabi address is invalid?
-
-Some wallets/exchanges do not yet support native SegWit bech32 addresses and may give an error message (e.g. "unknown bitcoin address").
-Please contact these services to upgrade their infrastructure to support the latest industry standards.
-Wasabi cannot generate non-SegWit addresses, so one solution is to manage your funds with a wallet which does support legacy addresses.
-To check Bech32 adoption and wallets/exchanges support you can follow the [Bitcoin Wiki](https://en.bitcoin.it/wiki/Bech32_adoption#Software_Wallets) and [Bitcoin Optech](https://bitcoinops.org/en/compatibility/#segwit-addresses).
-
 ### Where can I find my address QR code?
 
 When a new address is generated the QR code, address and label are displayed.
