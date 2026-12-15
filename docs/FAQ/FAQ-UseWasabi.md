@@ -276,7 +276,7 @@ If you shutdown your computer or kill Wasabi while a wallet is synchronizing the
 
 ### How do I resync (rescan) my wallet?
 
-Since Wasabi version [2.5.0](https://github.com/WalletWasabi/WalletWasabi/releases/tag/v2.5.0) there is a _Resync Wallet_ button at the _Tools_ tab at _Wallet Settings_.
+There is a _Resync Wallet_ button at the _Tools_ tab at _Wallet Settings_.
 Optionally, you can specify a block height to resync from, and since Wasabi version [2.8.4](https://github.com/WalletWasabi/WalletWasabi/releases/tag/v2.8.4) you can also raise the gap limit there, to find funds on addresses beyond the current range.
 Wasabi restarts and synchronizes the wallet again.
 
@@ -729,7 +729,7 @@ So when sending, less than 0.00338462 BTC (to cover the mining fees) should be e
 ![Wasabi Wallet Privacy Progress Tile](/PrivacyProgressTile.png "Wasabi Wallet Privacy Progress Tile")
 
 :::tip Use the Privacy Suggestions
-Since Wasabi version [2.0.4](https://github.com/WalletWasabi/WalletWasabi/releases/tag/v2.0.4), there are privacy suggestions to only send private or semi-private coins.
+There are privacy suggestions to only send private or semi-private coins.
 :::
 
 Read more [here](/using-wasabi/Send.md#privacy-suggestions).
@@ -939,7 +939,7 @@ Alternatively, coins can be excluded from coinjoin using the [excludefromcoinjoi
 
 ### Can I coinjoin to another wallet?
 
-Yes, since Wasabi version [2.0.7.2](https://github.com/WalletWasabi/WalletWasabi/releases/tag/v2.0.7.2) it is possible to coinjoin to another wallet.
+Yes, it is possible to coinjoin to another wallet.
 
 The output wallet must be loaded in Wasabi, as it is not possible to coinjoin to an external wallet.
 It will coinjoin as usual, but use the other wallet's addresses for the coinjoin outputs.
@@ -1447,7 +1447,7 @@ This chain of links between inputs being spent and outputs being generated is ve
 
 The default [send workflow](/using-wasabi/Send.md#how-to-send-bitcoin-step-by-step) uses the automatic coin selection algorithm by default, which is optimized in a way that "traditional" coin control is obsolete.
 
-However, since Wasabi version [2.1.0.0](https://github.com/WalletWasabi/WalletWasabi/releases/tag/v2.1.0.0) the user can use the _Manual Control_ option to select which coins to be used for the transaction.
+However, the user can use the _Manual Control_ option to select which coins to be used for the transaction.
 
 ![Send Button SubAction](/SendButtonSubAction.png "Send Button SubAction")
 
