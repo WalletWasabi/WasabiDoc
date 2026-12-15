@@ -891,7 +891,7 @@ Wasabi communicates to the coordinator server to participate in coinjoins.
 By default, all communication is done over Tor.
 
 - [Can the coordinator attack me?](/FAQ/FAQ-Introduction.md#can-the-coordinator-attack-me)
-- [Is the backend's coordinator code open-source?](/FAQ/FAQ-Introduction.md#is-the-backend-s-coordinator-code-open-source)
+
 
 Then, there are five different phases in a coinjoin.
 You can follow these links to have a full explanation on that:

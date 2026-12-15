@@ -11,7 +11,7 @@
 
 ### Who can use Wasabi?
 
-Every single line of code in Wasabi, the [GUI](https://github.com/WalletWasabi/WalletWasabi/tree/master/WalletWasabi.Fluent), the [backend](https://github.com/WalletWasabi/WalletWasabi/tree/master/WalletWasabi.Backend), the [coordinator](https://github.com/WalletWasabi/WalletWasabi/tree/master/WalletWasabi.Coordinator), the [daemon](https://github.com/WalletWasabi/WalletWasabi/tree/master/WalletWasabi.Daemon), the [tests](https://github.com/WalletWasabi/WalletWasabi/tree/master/WalletWasabi.Tests), the [library](https://github.com/WalletWasabi/WalletWasabi/tree/master/WalletWasabi), the [documentation](https://github.com/WalletWasabi/WasabiDoc) - has always been and will always be libre and open-source under the [MIT license](https://github.com/WalletWasabi/WalletWasabi/blob/master/LICENSE.md).
+Every single line of code in Wasabi, the [GUI](https://github.com/WalletWasabi/WalletWasabi/tree/master/WalletWasabi.Fluent), the [coordinator](https://github.com/WalletWasabi/WalletWasabi/tree/master/WalletWasabi.Coordinator), the [daemon](https://github.com/WalletWasabi/WalletWasabi/tree/master/WalletWasabi.Daemon), the [tests](https://github.com/WalletWasabi/WalletWasabi/tree/master/WalletWasabi.Tests), the [library](https://github.com/WalletWasabi/WalletWasabi/tree/master/WalletWasabi), the [documentation](https://github.com/WalletWasabi/WasabiDoc) - has always been and will always be libre and open-source under the [MIT license](https://github.com/WalletWasabi/WalletWasabi/blob/master/LICENSE.md).
 This means that anyone, yes, ANYONE can use Wasabi without permission, for any use case, free of charge.
 
 Wasabi is used by individuals to make everyday payments, manage their hardware wallet's cold storage, and coinjoin their sats for additional privacy.
@@ -76,10 +76,6 @@ If a node providing these filters were to misbehave, your wallet could display f
 
 Prior to Wasabi version [2.8.0](https://github.com/WalletWasabi/WalletWasabi/releases/tag/v2.8.0) Wasabi fetches the block filters from the indexer.
 But now the client is no longer dependent on a Wasabi backend for downloading filters to synchronize the wallet.
-
-### Is the Backend's (Coordinator) code open-source?
-
-Yes, you can verify the code on [GitHub](https://github.com/WalletWasabi/WalletWasabi/tree/master/WalletWasabi.Backend).
 
 ### Is there an Android/iOs version?
 
